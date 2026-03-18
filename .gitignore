@@ -1,0 +1,40 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Node.js / Client
+client/node_modules/
+client/dist/
+client/build/
+client/.DS_Store
+client/npm-debug.log*
+client/yarn-debug.log*
+client/yarn-error.log*
+
+# Python / Server-AI
+server-ai/venv/
+server-ai/__pycache__/
+server-ai/*.pyc
+server-ai/*.pyo
+server-ai/*.egg-info/
+server-ai/.Python
+server-ai/build/
+server-ai/develop-eggs/
+server-ai/dist/
+server-ai/.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Misc
+.DS_Store
+*.log

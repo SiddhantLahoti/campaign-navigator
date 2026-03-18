@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* In Tailwind v4, we use @theme for custom colors/fonts if needed */
+@theme {
+  --color-brand: #2563eb;
+}
+
+/* Add this to ensure your charts and cards are visible on the white/slate theme */
+body {
+  @apply bg-slate-50 text-slate-900;
+}
